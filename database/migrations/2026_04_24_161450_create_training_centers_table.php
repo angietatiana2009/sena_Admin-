@@ -12,10 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('training_centers', function (Blueprint $table) {
-         $table->id();                
-        $table->string('name');      
-        $table->string('location');  
-        $table->timestamps();  
+            $table->id(); // Esta es la PK (Primary Key)
+            $table->string('name'); // Nombre del centro
+            $table->string('location'); // Ubicación que aparece en el diagrama
+            $table->timestamps();
         });
     }
 

@@ -13,20 +13,12 @@ class Teacher extends Model
         'training_center_id'
     ];
 
-    public function area()
-    {
-        return $this->belongsTo(Area::class);
-    }
+    public function courses() {
+    return $this->belongsToMany(Course::class, 'course_teacher');
+}
 
-   
-    public function trainingCenter()
-    {
-        return $this->belongsTo(TrainingCenter::class);
-    }
+public function trainingCenter() {
+    return $this->belongsTo(TrainingCenter::class, 'training_center_id');
+}
 
-   
-    public function courses()
-    {
-        return $this->belongsToMany(Course::class, 'course_teachers');
-    }
 }

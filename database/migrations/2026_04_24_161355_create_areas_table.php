@@ -1,4 +1,3 @@
-php artisan migrate
 <?php
 
 use Illuminate\Database\Migrations\Migration;
@@ -13,9 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('areas', function (Blueprint $table) {
-        $table->id();
-        $table->string('name');
-        $table->timestamps();
+            $table->id();
+            $table->string('name');
+            $table->timestamps();
         });
     }
 
@@ -27,7 +26,3 @@ return new class extends Migration
         Schema::dropIfExists('areas');
     }
 };
-
-
-
-

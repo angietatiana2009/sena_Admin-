@@ -15,14 +15,12 @@ class Apprentice extends Model
     ];
 
     // Relación: un aprendiz pertenece a un curso
-    public function course()
-    {
-        return $this->belongsTo(Course::class);
-    }
-
-    // Relación: un aprendiz usa un computador
-    public function computer()
-    {
-        return $this->belongsTo(Computer::class);
-    }
+    public function course() {
+    return $this->belongsTo(Course::class);
 }
+
+public function computer() {
+    return $this->belongsTo(Computer::class);
+
+
+}}

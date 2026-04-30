@@ -12,10 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('computers', function (Blueprint $table) {
-         $table->id();
-        $table->string('number');
-        $table->string('brand');
-        $table->timestamps();
+            $table->id();
+            $table->string('number'); // Número del equipo
+            $table->string('brand');  // Marca
+            $table->timestamps();
         });
     }
 

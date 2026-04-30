@@ -13,9 +13,15 @@ class Course extends Model
         'training_center_id'
     ];
 
-    // Relación: un curso pertenece a un área
-    public function area()
-    {
-        return $this->belongsTo(Area::class);
-    }
+   public function apprentices() {
+    return $this->hasMany(Apprentice::class);
+}
+
+public function teachers() {
+    return $this->belongsToMany(Teacher::class, 'course_teacher');
+}
+
+public function area() {
+    return $this->belongsTo(Area::class);
+}
 }
